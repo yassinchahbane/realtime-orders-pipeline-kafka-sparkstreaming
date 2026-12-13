@@ -1,0 +1,13 @@
+cd C:\Users\chahb\Desktop\realtime-orders-pipeline
+
+@'
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.log
+'@ | Set-Content -Encoding utf8 .gitignore
